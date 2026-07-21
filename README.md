@@ -12,3 +12,5 @@ Nexus Technologies Contribution
 Nexus Technologies designed and developed the complete eCommerce website, delivering a responsive, SEO-optimized, and performance-focused solution that enhances the brand's online presence, improves user experience, and provides a fast, secure, and scalable shopping platform across all devices.
 
 https://thisisbodjunk.com/?
+
+![Bodjunk eCommerce Preview](./bodjunk-fashion.jpg)
